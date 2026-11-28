@@ -1,5 +1,5 @@
 # Banking Credit Decision Support System (CDSS)
-### Practicals 9 & 10 Integration
+
 
 AI-assisted credit risk analysis and loan decision support application integrating **XGBoost**, **Deep Neural Network (DNN)**, and a **Combined Ensemble Model** with full **Explainable AI (XAI)**, **Model Evaluation**, and **Responsible AI** governance.
 
